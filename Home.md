@@ -1,0 +1,1 @@
+This week is halloween so make sure you know what costume you are going to wear. For example, you COULD dress up as The Rizzler67. However, as a 21 year old, I am far too mature wear said costume. 
